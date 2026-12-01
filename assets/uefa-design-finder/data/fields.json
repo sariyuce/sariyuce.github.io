@@ -1,0 +1,1685 @@
+[
+{
+"id": "ucl-26-27",
+"name": "Champions League 2026/27",
+"format": "ucl",
+"teams": [
+{
+"name": "Arsenal",
+"association": "England",
+"pot": 1
+},
+{
+"name": "Atlético Madrid",
+"association": "Spain",
+"pot": 1
+},
+{
+"name": "Barcelona",
+"association": "Spain",
+"pot": 1
+},
+{
+"name": "Bayern Munich",
+"association": "Germany",
+"pot": 1
+},
+{
+"name": "Inter",
+"association": "Italy",
+"pot": 1
+},
+{
+"name": "Liverpool",
+"association": "England",
+"pot": 1
+},
+{
+"name": "Manchester City",
+"association": "England",
+"pot": 1
+},
+{
+"name": "Paris Saint-Germain",
+"association": "France",
+"pot": 1
+},
+{
+"name": "Real Madrid",
+"association": "Spain",
+"pot": 1
+},
+{
+"name": "Aston Villa",
+"association": "England",
+"pot": 2
+},
+{
+"name": "Borussia Dortmund",
+"association": "Germany",
+"pot": 2
+},
+{
+"name": "Club Brugge",
+"association": "Belgium",
+"pot": 2
+},
+{
+"name": "Manchester United",
+"association": "England",
+"pot": 2
+},
+{
+"name": "PSV",
+"association": "Netherlands",
+"pot": 2
+},
+{
+"name": "Porto",
+"association": "Portugal",
+"pot": 2
+},
+{
+"name": "Real Betis",
+"association": "Spain",
+"pot": 2
+},
+{
+"name": "Roma",
+"association": "Italy",
+"pot": 2
+},
+{
+"name": "Sporting CP",
+"association": "Portugal",
+"pot": 2
+},
+{
+"name": "Bodø/Glimt",
+"association": "Norway",
+"pot": 3
+},
+{
+"name": "Fenerbahçe",
+"association": "Turkey",
+"pot": 3
+},
+{
+"name": "Feyenoord",
+"association": "Netherlands",
+"pot": 3
+},
+{
+"name": "Galatasaray",
+"association": "Turkey",
+"pot": 3
+},
+{
+"name": "Lille",
+"association": "France",
+"pot": 3
+},
+{
+"name": "Napoli",
+"association": "Italy",
+"pot": 3
+},
+{
+"name": "RB Leipzig",
+"association": "Germany",
+"pot": 3
+},
+{
+"name": "Shakhtar Donetsk",
+"association": "Ukraine",
+"pot": 3
+},
+{
+"name": "Villarreal",
+"association": "Spain",
+"pot": 3
+},
+{
+"name": "AEK Athens",
+"association": "Greece",
+"pot": 4
+},
+{
+"name": "Como",
+"association": "Italy",
+"pot": 4
+},
+{
+"name": "LASK",
+"association": "Austria",
+"pot": 4
+},
+{
+"name": "Lens",
+"association": "France",
+"pot": 4
+},
+{
+"name": "Sabah",
+"association": "Azerbaijan",
+"pot": 4
+},
+{
+"name": "Slavia Praha",
+"association": "Czechia",
+"pot": 4
+},
+{
+"name": "Slovan Bratislava",
+"association": "Slovakia",
+"pot": 4
+},
+{
+"name": "VfB Stuttgart",
+"association": "Germany",
+"pot": 4
+},
+{
+"name": "Viking",
+"association": "Norway",
+"pot": 4
+}
+]
+},
+{
+"id": "uel-26-27",
+"name": "Europa League 2026/27",
+"format": "ucl",
+"teams": [
+{
+"name": "AZ",
+"association": "Netherlands",
+"pot": 1
+},
+{
+"name": "Bayer Leverkusen",
+"association": "Germany",
+"pot": 1
+},
+{
+"name": "Benfica",
+"association": "Portugal",
+"pot": 1
+},
+{
+"name": "Juventus",
+"association": "Italy",
+"pot": 1
+},
+{
+"name": "Lyon",
+"association": "France",
+"pot": 1
+},
+{
+"name": "Marseille",
+"association": "France",
+"pot": 1
+},
+{
+"name": "Milan",
+"association": "Italy",
+"pot": 1
+},
+{
+"name": "Olympiacos",
+"association": "Greece",
+"pot": 1
+},
+{
+"name": "Real Sociedad",
+"association": "Spain",
+"pot": 1
+},
+{
+"name": "Anderlecht",
+"association": "Belgium",
+"pot": 2
+},
+{
+"name": "Celtic",
+"association": "Scotland",
+"pot": 2
+},
+{
+"name": "Dinamo Zagreb",
+"association": "Croatia",
+"pot": 2
+},
+{
+"name": "Ferencváros",
+"association": "Hungary",
+"pot": 2
+},
+{
+"name": "Red Bull Salzburg",
+"association": "Austria",
+"pot": 2
+},
+{
+"name": "Rennes",
+"association": "France",
+"pot": 2
+},
+{
+"name": "Sparta Prague",
+"association": "Czechia",
+"pot": 2
+},
+{
+"name": "Union Saint-Gilloise",
+"association": "Belgium",
+"pot": 2
+},
+{
+"name": "Viktoria Plzeň",
+"association": "Czechia",
+"pot": 2
+},
+{
+"name": "Bournemouth",
+"association": "England",
+"pot": 3
+},
+{
+"name": "Celje",
+"association": "Slovenia",
+"pot": 3
+},
+{
+"name": "Celta Vigo",
+"association": "Spain",
+"pot": 3
+},
+{
+"name": "Crystal Palace",
+"association": "England",
+"pot": 3
+},
+{
+"name": "Jagiellonia Białystok",
+"association": "Poland",
+"pot": 3
+},
+{
+"name": "Lech Poznań",
+"association": "Poland",
+"pot": 3
+},
+{
+"name": "Omonia",
+"association": "Cyprus",
+"pot": 3
+},
+{
+"name": "Sturm Graz",
+"association": "Austria",
+"pot": 3
+},
+{
+"name": "Sunderland",
+"association": "England",
+"pot": 3
+},
+{
+"name": "Ararat-Armenia",
+"association": "Armenia",
+"pot": 4
+},
+{
+"name": "Beşiktaş",
+"association": "Turkey",
+"pot": 4
+},
+{
+"name": "Hapoel Be'er Sheva",
+"association": "Israel",
+"pot": 4
+},
+{
+"name": "Levski Sofia",
+"association": "Bulgaria",
+"pot": 4
+},
+{
+"name": "Lillestrøm",
+"association": "Norway",
+"pot": 4
+},
+{
+"name": "NEC",
+"association": "Netherlands",
+"pot": 4
+},
+{
+"name": "OFI",
+"association": "Greece",
+"pot": 4
+},
+{
+"name": "TSG Hoffenheim",
+"association": "Germany",
+"pot": 4
+},
+{
+"name": "Torreense",
+"association": "Portugal",
+"pot": 4
+}
+]
+},
+{
+"id": "uecl-26-27",
+"name": "Conference League 2026/27",
+"format": "uecl",
+"teams": [
+{
+"name": "Ajax",
+"association": "Netherlands",
+"pot": 1
+},
+{
+"name": "Atalanta",
+"association": "Italy",
+"pot": 1
+},
+{
+"name": "Braga",
+"association": "Portugal",
+"pot": 1
+},
+{
+"name": "Copenhagen",
+"association": "Denmark",
+"pot": 1
+},
+{
+"name": "Monaco",
+"association": "France",
+"pot": 1
+},
+{
+"name": "SC Freiburg",
+"association": "Germany",
+"pot": 1
+},
+{
+"name": "Brighton & Hove Albion",
+"association": "England",
+"pot": 2
+},
+{
+"name": "Gent",
+"association": "Belgium",
+"pot": 2
+},
+{
+"name": "Midtjylland",
+"association": "Denmark",
+"pot": 2
+},
+{
+"name": "Pafos",
+"association": "Cyprus",
+"pot": 2
+},
+{
+"name": "Panathinaikos",
+"association": "Greece",
+"pot": 2
+},
+{
+"name": "Red Star Belgrade",
+"association": "Serbia",
+"pot": 2
+},
+{
+"name": "Borac Banja Luka",
+"association": "Bosnia and Herzegovina",
+"pot": 3
+},
+{
+"name": "Getafe",
+"association": "Spain",
+"pot": 3
+},
+{
+"name": "KuPS",
+"association": "Finland",
+"pot": 3
+},
+{
+"name": "Lincoln Red Imps",
+"association": "Gibraltar",
+"pot": 3
+},
+{
+"name": "Lugano",
+"association": "Switzerland",
+"pot": 3
+},
+{
+"name": "Twente",
+"association": "Netherlands",
+"pot": 3
+},
+{
+"name": "Brann",
+"association": "Norway",
+"pot": 4
+},
+{
+"name": "Heart of Midlothian",
+"association": "Scotland",
+"pot": 4
+},
+{
+"name": "Kairat",
+"association": "Kazakhstan",
+"pot": 4
+},
+{
+"name": "Sint-Truiden",
+"association": "Belgium",
+"pot": 4
+},
+{
+"name": "Trabzonspor",
+"association": "Turkey",
+"pot": 4
+},
+{
+"name": "Universitatea Craiova",
+"association": "Romania",
+"pot": 4
+},
+{
+"name": "AGF",
+"association": "Denmark",
+"pot": 5
+},
+{
+"name": "Hajduk Split",
+"association": "Croatia",
+"pot": 5
+},
+{
+"name": "Inter Club d'Escaldes",
+"association": "Andorra",
+"pot": 5
+},
+{
+"name": "Jablonec",
+"association": "Czechia",
+"pot": 5
+},
+{
+"name": "Nordsjælland",
+"association": "Denmark",
+"pot": 5
+},
+{
+"name": "Riga",
+"association": "Latvia",
+"pot": 5
+},
+{
+"name": "CSKA Sofia",
+"association": "Bulgaria",
+"pot": 6
+},
+{
+"name": "Egnatia",
+"association": "Albania",
+"pot": 6
+},
+{
+"name": "Iberia 1999",
+"association": "Georgia",
+"pot": 6
+},
+{
+"name": "Kauno Žalgiris",
+"association": "Lithuania",
+"pot": 6
+},
+{
+"name": "Mjällby AIF",
+"association": "Sweden",
+"pot": 6
+},
+{
+"name": "Thun",
+"association": "Switzerland",
+"pot": 6
+}
+]
+},
+{
+"id": "ucl-25-26",
+"name": "Champions League 2025/26",
+"format": "ucl",
+"teams": [
+{
+"name": "Barcelona",
+"association": "Spain",
+"pot": 1
+},
+{
+"name": "Bayern Munich",
+"association": "Germany",
+"pot": 1
+},
+{
+"name": "Borussia Dortmund",
+"association": "Germany",
+"pot": 1
+},
+{
+"name": "Chelsea",
+"association": "England",
+"pot": 1
+},
+{
+"name": "Inter",
+"association": "Italy",
+"pot": 1
+},
+{
+"name": "Liverpool",
+"association": "England",
+"pot": 1
+},
+{
+"name": "Manchester City",
+"association": "England",
+"pot": 1
+},
+{
+"name": "Paris Saint-Germain",
+"association": "France",
+"pot": 1
+},
+{
+"name": "Real Madrid",
+"association": "Spain",
+"pot": 1
+},
+{
+"name": "Arsenal",
+"association": "England",
+"pot": 2
+},
+{
+"name": "Atalanta",
+"association": "Italy",
+"pot": 2
+},
+{
+"name": "Atlético Madrid",
+"association": "Spain",
+"pot": 2
+},
+{
+"name": "Benfica",
+"association": "Portugal",
+"pot": 2
+},
+{
+"name": "Club Brugge",
+"association": "Belgium",
+"pot": 2
+},
+{
+"name": "Eintracht Frankfurt",
+"association": "Germany",
+"pot": 2
+},
+{
+"name": "Juventus",
+"association": "Italy",
+"pot": 2
+},
+{
+"name": "Leverkusen",
+"association": "Germany",
+"pot": 2
+},
+{
+"name": "Villarreal",
+"association": "Spain",
+"pot": 2
+},
+{
+"name": "Ajax",
+"association": "Netherlands",
+"pot": 3
+},
+{
+"name": "Bodø/Glimt",
+"association": "Norway",
+"pot": 3
+},
+{
+"name": "Marseille",
+"association": "France",
+"pot": 3
+},
+{
+"name": "Napoli",
+"association": "Italy",
+"pot": 3
+},
+{
+"name": "Olympiacos",
+"association": "Greece",
+"pot": 3
+},
+{
+"name": "PSV",
+"association": "Netherlands",
+"pot": 3
+},
+{
+"name": "Slavia Praha",
+"association": "Czechia",
+"pot": 3
+},
+{
+"name": "Sporting CP",
+"association": "Portugal",
+"pot": 3
+},
+{
+"name": "Tottenham",
+"association": "England",
+"pot": 3
+},
+{
+"name": "Athletic Club",
+"association": "Spain",
+"pot": 4
+},
+{
+"name": "Copenhagen",
+"association": "Denmark",
+"pot": 4
+},
+{
+"name": "Galatasaray",
+"association": "Turkey",
+"pot": 4
+},
+{
+"name": "Kairat Almaty",
+"association": "Kazakhstan",
+"pot": 4
+},
+{
+"name": "Monaco",
+"association": "France",
+"pot": 4
+},
+{
+"name": "Newcastle",
+"association": "England",
+"pot": 4
+},
+{
+"name": "Pafos",
+"association": "Cyprus",
+"pot": 4
+},
+{
+"name": "Qarabağ",
+"association": "Azerbaijan",
+"pot": 4
+},
+{
+"name": "Union SG",
+"association": "Belgium",
+"pot": 4
+}
+]
+},
+{
+"id": "uel-25-26",
+"name": "Europa League 2025/26",
+"format": "ucl",
+"teams": [
+{
+"name": "Aston Villa",
+"association": "England",
+"pot": 1
+},
+{
+"name": "Dinamo Zagreb",
+"association": "Croatia",
+"pot": 1
+},
+{
+"name": "Feyenoord",
+"association": "Netherlands",
+"pot": 1
+},
+{
+"name": "Lille",
+"association": "France",
+"pot": 1
+},
+{
+"name": "Porto",
+"association": "Portugal",
+"pot": 1
+},
+{
+"name": "Rangers",
+"association": "Scotland",
+"pot": 1
+},
+{
+"name": "Real Betis",
+"association": "Spain",
+"pot": 1
+},
+{
+"name": "Red Bull Salzburg",
+"association": "Austria",
+"pot": 1
+},
+{
+"name": "Roma",
+"association": "Italy",
+"pot": 1
+},
+{
+"name": "Braga",
+"association": "Portugal",
+"pot": 2
+},
+{
+"name": "Celtic",
+"association": "Scotland",
+"pot": 2
+},
+{
+"name": "Fenerbahçe",
+"association": "Turkey",
+"pot": 2
+},
+{
+"name": "Ferencváros",
+"association": "Hungary",
+"pot": 2
+},
+{
+"name": "Lyon",
+"association": "France",
+"pot": 2
+},
+{
+"name": "Maccabi Tel Aviv",
+"association": "Israel",
+"pot": 2
+},
+{
+"name": "PAOK",
+"association": "Greece",
+"pot": 2
+},
+{
+"name": "Red Star Belgrade",
+"association": "Serbia",
+"pot": 2
+},
+{
+"name": "Viktoria Plzeň",
+"association": "Czechia",
+"pot": 2
+},
+{
+"name": "Basel",
+"association": "Switzerland",
+"pot": 3
+},
+{
+"name": "FCSB",
+"association": "Romania",
+"pot": 3
+},
+{
+"name": "Ludogorets Razgrad",
+"association": "Bulgaria",
+"pot": 3
+},
+{
+"name": "Midtjylland",
+"association": "Denmark",
+"pot": 3
+},
+{
+"name": "Nice",
+"association": "France",
+"pot": 3
+},
+{
+"name": "Nottingham Forest",
+"association": "England",
+"pot": 3
+},
+{
+"name": "SC Freiburg",
+"association": "Germany",
+"pot": 3
+},
+{
+"name": "Sturm Graz",
+"association": "Austria",
+"pot": 3
+},
+{
+"name": "Young Boys",
+"association": "Switzerland",
+"pot": 3
+},
+{
+"name": "Bologna",
+"association": "Italy",
+"pot": 4
+},
+{
+"name": "Brann",
+"association": "Norway",
+"pot": 4
+},
+{
+"name": "Celta Vigo",
+"association": "Spain",
+"pot": 4
+},
+{
+"name": "Genk",
+"association": "Belgium",
+"pot": 4
+},
+{
+"name": "Go Ahead Eagles",
+"association": "Netherlands",
+"pot": 4
+},
+{
+"name": "Malmö FF",
+"association": "Sweden",
+"pot": 4
+},
+{
+"name": "Panathinaikos",
+"association": "Greece",
+"pot": 4
+},
+{
+"name": "Utrecht",
+"association": "Netherlands",
+"pot": 4
+},
+{
+"name": "VfB Stuttgart",
+"association": "Germany",
+"pot": 4
+}
+]
+},
+{
+"id": "uecl-25-26",
+"name": "Conference League 2025/26",
+"format": "uecl",
+"teams": [
+{
+"name": "AZ",
+"association": "Netherlands",
+"pot": 1
+},
+{
+"name": "Fiorentina",
+"association": "Italy",
+"pot": 1
+},
+{
+"name": "Legia Warsaw",
+"association": "Poland",
+"pot": 1
+},
+{
+"name": "Rapid Wien",
+"association": "Austria",
+"pot": 1
+},
+{
+"name": "Shakhtar Donetsk",
+"association": "Ukraine",
+"pot": 1
+},
+{
+"name": "Slovan Bratislava",
+"association": "Slovakia",
+"pot": 1
+},
+{
+"name": "Crystal Palace",
+"association": "England",
+"pot": 2
+},
+{
+"name": "Dynamo Kyiv",
+"association": "Ukraine",
+"pot": 2
+},
+{
+"name": "Lech Poznań",
+"association": "Poland",
+"pot": 2
+},
+{
+"name": "Rayo Vallecano",
+"association": "Spain",
+"pot": 2
+},
+{
+"name": "Shamrock Rovers",
+"association": "Republic of Ireland",
+"pot": 2
+},
+{
+"name": "Sparta Prague",
+"association": "Czechia",
+"pot": 2
+},
+{
+"name": "Celje",
+"association": "Slovenia",
+"pot": 3
+},
+{
+"name": "Jagiellonia Białystok",
+"association": "Poland",
+"pot": 3
+},
+{
+"name": "Mainz 05",
+"association": "Germany",
+"pot": 3
+},
+{
+"name": "Omonia",
+"association": "Cyprus",
+"pot": 3
+},
+{
+"name": "Rijeka",
+"association": "Croatia",
+"pot": 3
+},
+{
+"name": "Strasbourg",
+"association": "France",
+"pot": 3
+},
+{
+"name": "AEK Athens",
+"association": "Greece",
+"pot": 4
+},
+{
+"name": "Aberdeen",
+"association": "Scotland",
+"pot": 4
+},
+{
+"name": "Drita",
+"association": "Kosovo",
+"pot": 4
+},
+{
+"name": "KuPS",
+"association": "Finland",
+"pot": 4
+},
+{
+"name": "Lincoln Red Imps",
+"association": "Gibraltar",
+"pot": 4
+},
+{
+"name": "Zrinjski Mostar",
+"association": "Bosnia and Herzegovina",
+"pot": 4
+},
+{
+"name": "AEK Larnaca",
+"association": "Cyprus",
+"pot": 5
+},
+{
+"name": "Breiðablik",
+"association": "Iceland",
+"pot": 5
+},
+{
+"name": "Raków Częstochowa",
+"association": "Poland",
+"pot": 5
+},
+{
+"name": "Samsunspor",
+"association": "Turkey",
+"pot": 5
+},
+{
+"name": "Shkëndija",
+"association": "North Macedonia",
+"pot": 5
+},
+{
+"name": "Sigma Olomouc",
+"association": "Czechia",
+"pot": 5
+},
+{
+"name": "BK Häcken",
+"association": "Sweden",
+"pot": 6
+},
+{
+"name": "Hamrun Spartans",
+"association": "Malta",
+"pot": 6
+},
+{
+"name": "Lausanne-Sport",
+"association": "Switzerland",
+"pot": 6
+},
+{
+"name": "Noah",
+"association": "Armenia",
+"pot": 6
+},
+{
+"name": "Shelbourne",
+"association": "Republic of Ireland",
+"pot": 6
+},
+{
+"name": "Universitatea Craiova",
+"association": "Romania",
+"pot": 6
+}
+]
+},
+{
+"id": "ucl-24-25",
+"name": "Champions League 2024/25",
+"format": "ucl",
+"teams": [
+{
+"name": "Barcelona",
+"association": "Spain",
+"pot": 1
+},
+{
+"name": "Bayern Munich",
+"association": "Germany",
+"pot": 1
+},
+{
+"name": "Borussia Dortmund",
+"association": "Germany",
+"pot": 1
+},
+{
+"name": "Inter Milan",
+"association": "Italy",
+"pot": 1
+},
+{
+"name": "Liverpool",
+"association": "England",
+"pot": 1
+},
+{
+"name": "Manchester City",
+"association": "England",
+"pot": 1
+},
+{
+"name": "Paris Saint-Germain",
+"association": "France",
+"pot": 1
+},
+{
+"name": "RB Leipzig",
+"association": "Germany",
+"pot": 1
+},
+{
+"name": "Real Madrid",
+"association": "Spain",
+"pot": 1
+},
+{
+"name": "Arsenal",
+"association": "England",
+"pot": 2
+},
+{
+"name": "Atalanta",
+"association": "Italy",
+"pot": 2
+},
+{
+"name": "Atlético Madrid",
+"association": "Spain",
+"pot": 2
+},
+{
+"name": "Bayer Leverkusen",
+"association": "Germany",
+"pot": 2
+},
+{
+"name": "Benfica",
+"association": "Portugal",
+"pot": 2
+},
+{
+"name": "Club Brugge",
+"association": "Belgium",
+"pot": 2
+},
+{
+"name": "Juventus",
+"association": "Italy",
+"pot": 2
+},
+{
+"name": "Milan",
+"association": "Italy",
+"pot": 2
+},
+{
+"name": "Shakhtar Donetsk",
+"association": "Ukraine",
+"pot": 2
+},
+{
+"name": "Celtic",
+"association": "Scotland",
+"pot": 3
+},
+{
+"name": "Dinamo Zagreb",
+"association": "Croatia",
+"pot": 3
+},
+{
+"name": "Feyenoord",
+"association": "Netherlands",
+"pot": 3
+},
+{
+"name": "Lille",
+"association": "France",
+"pot": 3
+},
+{
+"name": "PSV Eindhoven",
+"association": "Netherlands",
+"pot": 3
+},
+{
+"name": "Red Bull Salzburg",
+"association": "Austria",
+"pot": 3
+},
+{
+"name": "Red Star Belgrade",
+"association": "Serbia",
+"pot": 3
+},
+{
+"name": "Sporting CP",
+"association": "Portugal",
+"pot": 3
+},
+{
+"name": "Young Boys",
+"association": "Switzerland",
+"pot": 3
+},
+{
+"name": "Aston Villa",
+"association": "England",
+"pot": 4
+},
+{
+"name": "Bologna",
+"association": "Italy",
+"pot": 4
+},
+{
+"name": "Brest",
+"association": "France",
+"pot": 4
+},
+{
+"name": "Girona",
+"association": "Spain",
+"pot": 4
+},
+{
+"name": "Monaco",
+"association": "France",
+"pot": 4
+},
+{
+"name": "Slovan Bratislava",
+"association": "Slovakia",
+"pot": 4
+},
+{
+"name": "Sparta Prague",
+"association": "Czechia",
+"pot": 4
+},
+{
+"name": "Sturm Graz",
+"association": "Austria",
+"pot": 4
+},
+{
+"name": "VfB Stuttgart",
+"association": "Germany",
+"pot": 4
+}
+]
+},
+{
+"id": "uel-24-25",
+"name": "Europa League 2024/25",
+"format": "ucl",
+"teams": [
+{
+"name": "Ajax",
+"association": "Netherlands",
+"pot": 1
+},
+{
+"name": "Eintracht Frankfurt",
+"association": "Germany",
+"pot": 1
+},
+{
+"name": "Lazio",
+"association": "Italy",
+"pot": 1
+},
+{
+"name": "Manchester United",
+"association": "England",
+"pot": 1
+},
+{
+"name": "Porto",
+"association": "Portugal",
+"pot": 1
+},
+{
+"name": "Rangers",
+"association": "Scotland",
+"pot": 1
+},
+{
+"name": "Roma",
+"association": "Italy",
+"pot": 1
+},
+{
+"name": "Slavia Prague",
+"association": "Czechia",
+"pot": 1
+},
+{
+"name": "Tottenham Hotspur",
+"association": "England",
+"pot": 1
+},
+{
+"name": "AZ",
+"association": "Netherlands",
+"pot": 2
+},
+{
+"name": "Braga",
+"association": "Portugal",
+"pot": 2
+},
+{
+"name": "Fenerbahçe",
+"association": "Turkey",
+"pot": 2
+},
+{
+"name": "Ferencváros",
+"association": "Hungary",
+"pot": 2
+},
+{
+"name": "Lyon",
+"association": "France",
+"pot": 2
+},
+{
+"name": "Maccabi Tel Aviv",
+"association": "Israel",
+"pot": 2
+},
+{
+"name": "Olympiacos",
+"association": "Greece",
+"pot": 2
+},
+{
+"name": "PAOK",
+"association": "Greece",
+"pot": 2
+},
+{
+"name": "Real Sociedad",
+"association": "Spain",
+"pot": 2
+},
+{
+"name": "Bodø/Glimt",
+"association": "Norway",
+"pot": 3
+},
+{
+"name": "Dynamo Kyiv",
+"association": "Ukraine",
+"pot": 3
+},
+{
+"name": "Galatasaray",
+"association": "Turkey",
+"pot": 3
+},
+{
+"name": "Ludogorets Razgrad",
+"association": "Bulgaria",
+"pot": 3
+},
+{
+"name": "Malmö FF",
+"association": "Sweden",
+"pot": 3
+},
+{
+"name": "Midtjylland",
+"association": "Denmark",
+"pot": 3
+},
+{
+"name": "Qarabağ",
+"association": "Azerbaijan",
+"pot": 3
+},
+{
+"name": "Union Saint-Gilloise",
+"association": "Belgium",
+"pot": 3
+},
+{
+"name": "Viktoria Plzeň",
+"association": "Czechia",
+"pot": 3
+},
+{
+"name": "Anderlecht",
+"association": "Belgium",
+"pot": 4
+},
+{
+"name": "Athletic Bilbao",
+"association": "Spain",
+"pot": 4
+},
+{
+"name": "Beşiktaş",
+"association": "Turkey",
+"pot": 4
+},
+{
+"name": "FCSB",
+"association": "Romania",
+"pot": 4
+},
+{
+"name": "IF Elfsborg",
+"association": "Sweden",
+"pot": 4
+},
+{
+"name": "Nice",
+"association": "France",
+"pot": 4
+},
+{
+"name": "RFS",
+"association": "Latvia",
+"pot": 4
+},
+{
+"name": "TSG Hoffenheim",
+"association": "Germany",
+"pot": 4
+},
+{
+"name": "Twente",
+"association": "Netherlands",
+"pot": 4
+}
+]
+},
+{
+"id": "uecl-24-25",
+"name": "Conference League 2024/25",
+"format": "uecl",
+"teams": [
+{
+"name": "Chelsea",
+"association": "England",
+"pot": 1
+},
+{
+"name": "Copenhagen",
+"association": "Denmark",
+"pot": 1
+},
+{
+"name": "Fiorentina",
+"association": "Italy",
+"pot": 1
+},
+{
+"name": "Gent",
+"association": "Belgium",
+"pot": 1
+},
+{
+"name": "LASK",
+"association": "Austria",
+"pot": 1
+},
+{
+"name": "Real Betis",
+"association": "Spain",
+"pot": 1
+},
+{
+"name": "1. FC Heidenheim",
+"association": "Germany",
+"pot": 2
+},
+{
+"name": "APOEL",
+"association": "Cyprus",
+"pot": 2
+},
+{
+"name": "Djurgårdens IF",
+"association": "Sweden",
+"pot": 2
+},
+{
+"name": "Legia Warsaw",
+"association": "Poland",
+"pot": 2
+},
+{
+"name": "Molde",
+"association": "Norway",
+"pot": 2
+},
+{
+"name": "İstanbul Başakşehir",
+"association": "Turkey",
+"pot": 2
+},
+{
+"name": "Astana",
+"association": "Kazakhstan",
+"pot": 3
+},
+{
+"name": "HJK",
+"association": "Finland",
+"pot": 3
+},
+{
+"name": "Olimpija Ljubljana",
+"association": "Slovenia",
+"pot": 3
+},
+{
+"name": "Omonia",
+"association": "Cyprus",
+"pot": 3
+},
+{
+"name": "Rapid Wien",
+"association": "Austria",
+"pot": 3
+},
+{
+"name": "Vitória de Guimarães",
+"association": "Portugal",
+"pot": 3
+},
+{
+"name": "Cercle Brugge",
+"association": "Belgium",
+"pot": 4
+},
+{
+"name": "Heart of Midlothian",
+"association": "Scotland",
+"pot": 4
+},
+{
+"name": "Lugano",
+"association": "Switzerland",
+"pot": 4
+},
+{
+"name": "Mladá Boleslav",
+"association": "Czechia",
+"pot": 4
+},
+{
+"name": "Shamrock Rovers",
+"association": "Republic of Ireland",
+"pot": 4
+},
+{
+"name": "The New Saints",
+"association": "Wales",
+"pot": 4
+},
+{
+"name": "Borac Banja Luka",
+"association": "Bosnia and Herzegovina",
+"pot": 5
+},
+{
+"name": "Jagiellonia Białystok",
+"association": "Poland",
+"pot": 5
+},
+{
+"name": "Panathinaikos",
+"association": "Greece",
+"pot": 5
+},
+{
+"name": "Petrocub Hîncești",
+"association": "Moldova",
+"pot": 5
+},
+{
+"name": "St. Gallen",
+"association": "Switzerland",
+"pot": 5
+},
+{
+"name": "TSC",
+"association": "Serbia",
+"pot": 5
+},
+{
+"name": "Celje",
+"association": "Slovenia",
+"pot": 6
+},
+{
+"name": "Dinamo Minsk",
+"association": "Belarus",
+"pot": 6
+},
+{
+"name": "Larne",
+"association": "Northern Ireland",
+"pot": 6
+},
+{
+"name": "Noah",
+"association": "Armenia",
+"pot": 6
+},
+{
+"name": "Pafos",
+"association": "Cyprus",
+"pot": 6
+},
+{
+"name": "Víkingur Reykjavík",
+"association": "Iceland",
+"pot": 6
+}
+]
+}
+]
